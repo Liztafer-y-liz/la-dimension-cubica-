@@ -1,2 +1,2 @@
 # la-dimension-cubica-
-Un nuevo viaje hacia dimensiones desconocidas llenas de maravillas, anomalías y cosas imposibles de comprender.
+Expediente de la primera dimensión catalogada. Contiene observaciones, anomalías y registros de un mundo cuyas reglas físicas difieren radicalmente de las conocidas.
